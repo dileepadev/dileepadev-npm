@@ -15,22 +15,19 @@ Changes are organized into the following categories:
 
 ## [v0.1.1] - 2026-12-31
 
-### Changed
+### Changed - v0.1.1
 
 - Update the profile description and tagline to match [dileepa.dev](https://dileepa.dev)
+- Update the development dependencies with known vulnerabilities. The published package has no dependencies
 
-### Fixed
+### Fixed - v0.1.1
 
 - Correct the package name in the README: the install, import and `npx` examples used `dileepadev-npm`, which is not a published package
 - Check in the tests that `getVersion()` matches `package.json`
 
-### Security
-
-- Update the development dependencies with known vulnerabilities. The published package has no dependencies
-
 ## [v0.1.0] - 2026-02-21
 
-### Added
+### Added - v0.1.0
 
 - Add `README.md` with project overview and documentation
 - Add community standards files (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE`, `BRANCH_NAMING_GUIDELINES.md`, `COMMIT_MESSAGE_GUIDELINES.md`, `PULL_REQUEST_GUIDELINES.md`, `VERSIONING.md`, `TODO.md`, `CHANGELOG.md`)
@@ -43,10 +40,10 @@ Changes are organized into the following categories:
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
-<!-- v1.0.0 -->
+<!-- v0.1.1 -->
+<!-- v0.1.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/dileepadev-npm/branches
-[v0.1.1]: https://github.com/dileepadev/dileepadev-npm/releases/tag/v0.1.1
 [v0.1.0]: https://github.com/dileepadev/dileepadev-npm/releases/tag/v0.1.0
+[v0.1.1]: https://github.com/dileepadev/dileepadev-npm/releases/tag/v0.1.1
