@@ -1,6 +1,6 @@
 {
   "name": "@dileepadev/dileepadev-npm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A npm package about Dileepa Bandara.",
   "main": "./dist/src/main.js",
   "scripts": {

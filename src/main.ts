@@ -17,9 +17,10 @@ export const profile = {
     "Whether you have a question, an idea, or just want to reach out, I'd love to hear from you. Drop me a message anytime!",
   ],
   description: [
-    "I'm an Associate AI Engineer with expertise in artificial intelligence, software development, and cloud computing. I enjoy solving real-world problems through code and building impactful solutions that improve people's lives.",
-    "With hands-on experience in Python, TypeScript, and Azure, I specialize in designing and deploying AI systems that deliver real business value. I am particularly interested in the intersection of AI and human-computer interaction, focusing on creating technologies that enhance human capabilities rather than replace them.",
-    "Outside of work, I explore research, contribute to open-source projects, and stay up to date with the latest in AI. I also enjoy giving back to the community by volunteering, sharing knowledge, and creating content to help others grow and reach their goals.",
+    "An engineer who designs systems and explains them to a room.",
+    "My work runs across the stack, from agent architectures and LLM workflows to infrastructure, evaluation, and production interfaces. The challenges that interest me most are the ones that appear when AI moves beyond prototypes and into real-world use.",
+    "I focus on making AI reliable, observable, and practical to operate. That means thinking beyond the model itself and working across system design, deployment, testing, and the interfaces that connect it with people.",
+    "Beyond the code, I contribute through open source, technical writing, talks, workshops, and mentorship. I enjoy sharing what I learn and helping other engineers through the same challenges.",
   ],
   links: {
     email: "contact@dileepa.dev",
@@ -32,8 +33,7 @@ export const profile = {
     youtube: "https://youtube.com/@dileepadev",
   },
   name: "Dileepa Bandara",
-  tagline:
-    "I'm an AI Engineer passionate about building intelligent solutions that make a difference.",
+  tagline: "Building AI systems and the community around them.",
   title: "AI Engineer",
 };
 
@@ -74,5 +74,5 @@ export function getSocials(): Record<string, string> {
  * @returns {string} The package version.
  */
 export function getVersion(): string {
-  return "0.1.0";
+  return "0.1.1";
 }

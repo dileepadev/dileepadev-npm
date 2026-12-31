@@ -1,4 +1,5 @@
 import { describe, it, expect } from "vitest";
+import pkg from "../package.json" with { type: "json" };
 import {
   greet,
   getName,
@@ -72,7 +73,7 @@ describe("getVersion", () => {
     expect(version).toMatch(/^\d+\.\d+\.\d+$/);
   });
 
-  it("should return the current version", () => {
-    expect(getVersion()).toBe("0.1.0");
+  it("should match package.json", () => {
+    expect(getVersion()).toBe(pkg.version);
   });
 });

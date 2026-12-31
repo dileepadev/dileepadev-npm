@@ -13,6 +13,21 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v0.1.1] - 2026-12-31
+
+### Changed
+
+- Update the profile description and tagline to match [dileepa.dev](https://dileepa.dev)
+
+### Fixed
+
+- Correct the package name in the README: the install, import and `npx` examples used `dileepadev-npm`, which is not a published package
+- Check in the tests that `getVersion()` matches `package.json`
+
+### Security
+
+- Update the development dependencies with known vulnerabilities. The published package has no dependencies
+
 ## [v0.1.0] - 2026-02-21
 
 ### Added
@@ -33,4 +48,5 @@ Changes are organized into the following categories:
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/dileepadev-npm/branches
+[v0.1.1]: https://github.com/dileepadev/dileepadev-npm/releases/tag/v0.1.1
 [v0.1.0]: https://github.com/dileepadev/dileepadev-npm/releases/tag/v0.1.0

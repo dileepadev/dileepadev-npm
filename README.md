@@ -26,7 +26,7 @@ A simple utility npm package that provides information about **Dileepa Bandara**
 ## Installation
 
 ```bash
-npm install dileepadev-npm
+npm install @dileepadev/dileepadev-npm
 ```
 
 ## Usage
@@ -34,13 +34,13 @@ npm install dileepadev-npm
 ### As a library
 
 ```js
-import { greet, getAbout, getContact, getSocials } from 'dileepadev-npm';
+import { greet, getAbout, getContact, getSocials } from '@dileepadev/dileepadev-npm';
 
 console.log(greet('Dileepa'));
 // → "Hello, Dileepa!"
 
 console.log(getAbout());
-// → [ "I'm an Associate AI Engineer...", ... ]
+// → [ "An engineer who designs systems and explains them to a room.", ... ]
 
 console.log(getContact());
 // → "contact@dileepa.dev"
@@ -55,29 +55,29 @@ The package provides an executable. Install globally or use `npx`:
 
 ```bash
 # Get general help and command list
-npx dileepadev-npm help        # or --help, -h
+npx @dileepadev/dileepadev-npm help        # or --help, -h
 
 # Show version
-npx dileepadev-npm version     # or --version, -v
+npx @dileepadev/dileepadev-npm version     # or --version, -v
 
 # Show name
-npx dileepadev-npm name        # or --name
+npx @dileepadev/dileepadev-npm name        # or --name
 
 # Show about section
-npx dileepadev-npm about       # or --about
+npx @dileepadev/dileepadev-npm about       # or --about
 
 # Show contact details
-npx dileepadev-npm contact     # or --contact
+npx @dileepadev/dileepadev-npm contact     # or --contact
 
 # Show social links
-npx dileepadev-npm socials     # or --socials
+npx @dileepadev/dileepadev-npm socials     # or --socials
 
 # Get a friendly greeting (pass any name as the argument)
-npx dileepadev-npm Alice
+npx @dileepadev/dileepadev-npm Alice
 # → Hello, Alice!
 
 # Default greeting (no arguments)
-npx dileepadev-npm
+npx @dileepadev/dileepadev-npm
 # → Hello, World!
 ```
 
@@ -138,7 +138,7 @@ npm run build
 - Tests live in `tests/`.
 - Build output goes to `dist/`.
 - Edit the source, then run `npm run build` to compile.
-- Publish new versions via `npm version` / `npm publish`.
+- To release, bump the version in `package.json` and in `getVersion()` (a test checks that they match), then create a GitHub release. The publish workflow does the rest.
 
 ### Requirements
 
